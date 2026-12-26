@@ -1,0 +1,3 @@
+# path  size  sha256  source-url  path-inside-archive
+pandoc/3.14/pandoc.wasm 62515002 ecd6fe2ec6a0f6a7ed6240f4df1d8aa4c6b42872cba0bf8d8b0c02f121dcd9ec https://registry.npmjs.org/pandoc-wasm/-/pandoc-wasm-1.2.0.tgz package/src/pandoc.wasm
+magick/0.0.47/magick.wasm 15647232 c4a8388424d5cd4989918ac953bb977d6c7ddccc1a76ad2a95fe3eeda86c0157 https://registry.npmjs.org/@imagemagick/magick-wasm/-/magick-wasm-0.0.47.tgz package/dist/x86/magick.wasm
